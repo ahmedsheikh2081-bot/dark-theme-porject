@@ -1,0 +1,54 @@
+
+:root {
+    --bg-body: #f4f4f9;
+    --bg-container: #ffffff;
+    --text-color: #333333;
+    --border-color: #cbd5e1;
+}
+
+body.dark-mode {
+    --bg-body: #121214;
+    --bg-container: #1e1e24;
+    --text-color: #f1f5f9;
+    --border-color: #2d2d34;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: var(--bg-body);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease; 
+}
+
+#main-cantanner {
+    min-height: 400px;
+    width: 450px;
+    background-color: var(--bg-container); 
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 24px;
+    transition: all 0.3s ease;
+}
+
+#theme-toggle {
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-container);
+    color: var(--text-color);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
